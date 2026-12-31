@@ -17,7 +17,7 @@ Our team tested two neural networks on handwritten digits. Shifting each image t
 
 I developed SQL triggers and stored procedures for inventory management and worked on the admin tools for books and publishers. The database creates a replenishment order when stock crosses below a book’s reorder threshold and prevents duplicate delivery confirmations.
 
-### [xv6 kernel extensions · Project notes](https://github.com/sophieKalad/sophieKalad/blob/main/projects/xv6.md)
+### [xv6 kernel extensions](https://github.com/sophieKalad/xv6-kernel-extensions)
 *C · RISC-V*
 
 I implemented [recursive page table printing](https://github.com/Marcnabil10/xv6-os/commit/d8bb6c70387105e55acd6d5800d207ebde255076) and wrote [file system tests](https://github.com/Marcnabil10/xv6-os/commit/25a886846b81b9404d561aa0379fa8fde6ac3e5e) covering eight file sizes and truncation from 525 to 269 blocks.
