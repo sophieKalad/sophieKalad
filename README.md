@@ -3,9 +3,9 @@
 **Computer and Communication Engineering undergraduate**  
 Alexandria University, Egypt · Class of 2028
 
-I'm interested in machine learning and computer systems. My coursework has led me to explore how image classifiers respond to changes in their inputs and how databases keep inventory records consistent.
+I'm interested in machine learning and computer systems. My projects explore how image classifiers respond to changes in their inputs and how databases keep inventory records consistent.
 
-## Selected academic projects
+## Selected Projects
 
 ### [Image classification and model robustness](https://github.com/sophieKalad/neural-network-experiments)
 *Python · PyTorch · MNIST*
