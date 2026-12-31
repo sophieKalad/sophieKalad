@@ -22,6 +22,14 @@ I developed SQL triggers and stored procedures for inventory management and work
 
 Our team extended the file system to address up to **65,803 data blocks per file** and added a read-only page so processes could retrieve their IDs without a system call.
 
+### More project write-ups
+
+| Project | Focus |
+| --- | --- |
+| [Machine learning from scratch](https://github.com/sophieKalad/sophieKalad/blob/main/projects/ml-from-scratch.md) | Comparing custom classifiers with scikit-learn |
+| [SkillForge](https://github.com/sophieKalad/sophieKalad/blob/main/projects/skillforge.md) | Course management and progress tracking in Java |
+| [CPU scheduling simulator](https://github.com/sophieKalad/sophieKalad/blob/main/projects/cpu-scheduling.md) | Eight policies tested on 36 workloads in C++ |
+
 ## Technical skills
 
 - **Languages** · Python, C, C++, Java, SQL
