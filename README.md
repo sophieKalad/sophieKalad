@@ -20,7 +20,7 @@ I developed SQL triggers and stored procedures for inventory management and work
 ### [xv6 kernel extensions · Project notes](https://github.com/sophieKalad/sophieKalad/blob/main/projects/xv6.md)
 *C · RISC-V*
 
-Our team extended the file system to address up to **65,803 data blocks per file** and added a read-only page so processes could retrieve their IDs without a system call.
+I implemented [recursive page table printing](https://github.com/Marcnabil10/xv6-os/commit/d8bb6c70387105e55acd6d5800d207ebde255076) and wrote [file system tests](https://github.com/Marcnabil10/xv6-os/commit/25a886846b81b9404d561aa0379fa8fde6ac3e5e) covering eight file sizes and truncation from 525 to 269 blocks.
 
 ### More projects
 
