@@ -1,16 +1,30 @@
-## Hi there 👋
+# Sophie Joseph Awad
 
-<!--
-**sophieKalad/sophieKalad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer and Communication Engineering** · Alexandria University · Class of 2028
 
-Here are some ideas to get you started:
+I'm an engineering student interested in machine learning and computer systems. I like testing how small changes affect the way a system behaves, whether it's moving an image by two pixels or letting two customers order the last copy of a book.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What changes when a digit moves?
+
+In a team project, we compared two neural networks on handwritten digits from MNIST. We shifted each test image two pixels to the right and measured how often each model still identified the digit correctly.
+
+| Model | Original accuracy | Shifted accuracy | Drop |
+| :--- | ---: | ---: | ---: |
+| Fully connected | **98.10%** | 85.34% | 12.75 pp |
+| Convolutional | 97.24% | **88.89%** | 8.35 pp |
+
+The fully connected model led on the original images. After the shift, the convolutional model took the lead despite having about **71 times fewer parameters**. We used different training settings, so I'd like to repeat the experiment with matched training schedules to isolate the effect of architecture.
+
+## Systems projects
+
+**Bookshop · MySQL, Node.js**  
+I worked on database triggers, stored procedures, and the admin tools for managing books and publishers. One rule I helped implement creates a replenishment order when stock falls below a book's reorder threshold.
+
+**xv6 kernel extensions · C, RISC-V**  
+Our team extended the file system to support larger files using doubly indirect blocks. We also added a read-only page that lets a process look up its ID without a system call.
+
+## Beyond engineering
+
+I volunteer with GELFI, where I've helped organize a week-long summer camp and led activities for children. I also enjoy explaining science to younger learners.
+
+I speak Arabic, French, and English.
