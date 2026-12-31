@@ -25,6 +25,6 @@ Our team extended the file system to support larger files using doubly indirect 
 
 ## Beyond engineering
 
-I volunteer with GELFI, where I've helped organize a week-long summer camp and led activities for children. I also enjoy explaining science to younger learners.
+As a GELFI volunteer, I work directly with children with disabilities, including blind children and children with Down syndrome, as well as children who have lost one or both parents. I help plan outings, lead games and activities, and take the children out for lunch. I also helped organize a week-long summer camp in Hurghada. I also enjoy explaining science to younger learners.
 
 I speak Arabic, French, and English.
